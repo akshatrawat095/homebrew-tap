@@ -1,0 +1,18 @@
+name: Test Homebrew installation
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2
+      - name: Install and test the published tap
+        run: |
+          brew install akshatrawat095/tap/agentguard
+          agentguard --version
+          brew test akshatrawat095/tap/agentguard
