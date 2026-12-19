@@ -1,18 +1,18 @@
 class Agentguard < Formula
   desc "Review network requests and rewind workspace changes for coding agents"
   homepage "https://github.com/akshatrawat095/AgentGuard"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     url "https://github.com/akshatrawat095/AgentGuard/releases/download/v#{version}/agentguard-macos-aarch64.tar.gz"
-    sha256 "01dce13485bac50d860bf69dd2616f7ed739d7b948107b2e1f7a835430357ce7"
+    sha256 "f81886181c20ad3a97efa1c0481974ad47b1336ae7af09c821a078b008ae0e72"
     depends_on arch: :arm64
   end
 
   on_linux do
     url "https://github.com/akshatrawat095/AgentGuard/releases/download/v#{version}/agentguard-cli-linux-x86_64.tar.gz"
-    sha256 "bcfd4fb17265d983c7998a439ccb0b979294f9a398123e7da65a5e884c88e397"
+    sha256 "fdffa3fd19e3d72a050bbdde3b3fc7909b25ad802953882f2360a8c5d93d864a"
     depends_on arch: :x86_64
   end
 
